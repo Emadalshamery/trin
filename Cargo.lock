@@ -389,7 +389,7 @@ dependencies = [
  "keccak-asm",
  "paste",
  "proptest",
- "rand 0.9.1",
+ "rand 0.9.4",
  "ruint",
  "rustc-hash 2.1.1",
  "serde",
@@ -2316,7 +2316,7 @@ dependencies = [
  "crc",
  "digest 0.10.7",
  "libc",
- "rand 0.9.1",
+ "rand 0.9.4",
  "regex",
 ]
 
@@ -2869,7 +2869,7 @@ dependencies = [
  "ethereum_ssz",
  "ethereum_ssz_derive",
  "ethportal-api",
- "rand 0.9.1",
+ "rand 0.9.4",
  "reqwest",
  "rstest",
  "scraper",
@@ -3234,7 +3234,7 @@ dependencies = [
  "once_cell",
  "parking_lot 0.12.4",
  "quickcheck",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rayon",
  "rs_merkle",
  "rstest",
@@ -3276,7 +3276,7 @@ dependencies = [
  "itertools 0.14.0",
  "jsonrpsee",
  "portalnet",
- "rand 0.9.1",
+ "rand 0.9.4",
  "reth-ipc",
  "rpc",
  "serde",
@@ -4266,7 +4266,7 @@ checksum = "d06464e726471718db9ad3fefc020529fabcde03313a0fc3967510e2db5add12"
 dependencies = [
  "attohttpc",
  "log",
- "rand 0.9.1",
+ "rand 0.9.4",
  "url",
  "xmltree",
 ]
@@ -5702,7 +5702,7 @@ dependencies = [
  "lru 0.14.0",
  "portalnet",
  "prometheus_exporter",
- "rand 0.9.1",
+ "rand 0.9.4",
  "reqwest",
  "revm",
  "revm-primitives",
@@ -5751,7 +5751,7 @@ dependencies = [
  "lru 0.14.0",
  "parking_lot 0.12.4",
  "quickcheck",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rstest",
  "serde",
  "serial_test",
@@ -5936,7 +5936,7 @@ dependencies = [
  "bitflags 2.9.1",
  "lazy_static",
  "num-traits",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rand_chacha 0.9.0",
  "rand_xorshift",
  "regex-syntax 0.8.5",
@@ -6030,9 +6030,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.9.1"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9fbfd9d094a40bf3ae768db9361049ace4c0e04a4fd6b359518bd7b73a73dd97"
+checksum = "44c5af06bb1b7d3216d91932aed5265164bf384dc89cd6ba05cf59a35f5f76ea"
 dependencies = [
  "rand_chacha 0.9.0",
  "rand_core 0.9.3",
@@ -6683,7 +6683,7 @@ dependencies = [
  "primitive-types 0.12.2",
  "proptest",
  "rand 0.8.5",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rlp",
  "ruint-macro",
  "serde",
@@ -7101,7 +7101,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2c3c81b43dc2d8877c216a3fccf76677ee1ebccd429566d3e67447290d0c42b2"
 dependencies = [
  "bitcoin_hashes",
- "rand 0.9.1",
+ "rand 0.9.4",
  "secp256k1-sys 0.11.0",
 ]
 
@@ -8419,7 +8419,7 @@ dependencies = [
  "lazy_static",
  "parking_lot 0.12.4",
  "prometheus_exporter",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rayon",
  "reqwest",
  "revm",
@@ -8449,7 +8449,7 @@ dependencies = [
  "parking_lot 0.12.4",
  "portalnet",
  "quickcheck",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rstest",
  "rusqlite",
  "serde",
@@ -8521,7 +8521,7 @@ dependencies = [
  "quickcheck",
  "r2d2",
  "r2d2_sqlite",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rstest",
  "rusqlite",
  "strum",
@@ -8598,7 +8598,7 @@ dependencies = [
  "http 1.3.1",
  "httparse",
  "log",
- "rand 0.9.1",
+ "rand 0.9.4",
  "rustls 0.23.28",
  "rustls-pki-types",
  "sha1",
@@ -8773,7 +8773,7 @@ dependencies = [
  "ethportal-api",
  "jsonrpsee",
  "portalnet",
- "rand 0.9.1",
+ "rand 0.9.4",
  "tokio",
  "tracing",
  "tracing-subscriber 0.3.19",
